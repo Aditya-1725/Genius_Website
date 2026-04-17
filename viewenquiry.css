@@ -1,0 +1,160 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ccc;
+    display: flex;
+    flex-direction: row;
+    height: 100vh;
+    overflow-x: hidden;
+}
+.side-panel {
+    width: 250px;
+    background-color: #6c86f8;
+    color: white;
+    padding: 20px;
+    position: fixed; /* Fix position to prevent scrolling */
+    height: 100vh; /* Full viewport height */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Space between navigation links and logout */
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+    top: 0;
+    left: 0;
+}
+
+.side-panel h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-tabs {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-tabs li {
+    margin-bottom: 15px;
+}
+
+.nav-tabs a {
+    display: block;
+    text-decoration: none;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 5px;
+    background: linear-gradient(135deg, #433c9c, #6e66db);
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.nav-tabs a:hover,
+.nav-tabs a:focus {
+    background: linear-gradient(135deg, #433c9c, #6e66db);
+    transform: scale(1.05);
+}
+
+.logout {
+    margin-top: auto; /* Push the logout button near the bottom */
+    padding-bottom: 50px; /* Lift logout slightly from the edge */
+    text-align: center;
+}
+
+.logout-btn {
+    text-decoration: none;
+    color: white;
+    display: block;
+    text-align: center;
+    padding: 12px 20px; /* Match nav-tabs padding */
+    border-radius: 5px; /* Match nav-tabs border radius */
+    background: linear-gradient(135deg, #ff4d4d, #f76b6b); /* Consistent gradient */
+    font-size: 16px; /* Match nav-tabs font size */
+    font-weight: bold;
+    transition: transform 0.4s ease, background-color 0.4s ease, box-shadow 0.4s ease;
+    cursor: pointer;
+}
+
+.logout-btn:hover {
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(255, 65, 108, 0.7), 0 0 30px rgba(255, 75, 43, 0.7);
+}
+
+.logout-btn:active {
+    transform: scale(1.03);
+    box-shadow: 0 0 10px rgba(255, 65, 108, 0.5), 0 0 20px rgba(255, 75, 43, 0.5);
+}
+
+/* Main Content */
+.container {
+    display: flex;
+    margin-left: 250px; /* Adjust for the side panel */
+    flex-direction: column;
+    width: 100%;
+    background-color: white;
+    /* width: calc(100% - 250px); Ensure content width is adjusted for side panel */
+    padding: 20px;
+    overflow-x: hidden; /* Prevent horizontal scrolling */
+}
+
+/* Ensure no horizontal overflow and full screen height */
+.main-content {
+    background-color: white;
+    padding: 20px 40px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    height: calc(100vh - 40px); /* Adjust the height to fill the remaining space */
+    overflow-x: hidden; /* Prevent horizontal scrolling */
+    box-sizing: border-box; /* Prevent content from overflowing the container */
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+thead th {
+    background-color: #34495e;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f4f4f4;
+}
+
+td, th {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+
+tbody tr:hover {
+    background-color: #e8f4ff;
+}
+
+/* Button for Delete (optional styling) */
+.delete-btn {
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.delete-btn:hover {
+    background: linear-gradient(135deg, #ff6f61, #e74c3c);
+    transform: scale(1.1);
+}

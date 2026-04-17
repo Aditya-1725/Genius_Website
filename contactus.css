@@ -1,0 +1,61 @@
+
+.contactouter{
+    background-image: url('./Image/contactus background.jpg');
+    background-size: cover;
+    height: 900px;
+    width: 100%;
+    padding-top: 25px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding-bottom: 50px;
+}
+.contacttext{
+    font-size: 36px;
+    font-weight: bold;
+    background: linear-gradient(25deg, rgb(232, 179, 47), rgb(255, 185, 185));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+}
+.contactmiddle{
+    width: 70%;
+    height: 800px;
+    margin-top: 50px;
+    padding-top: 50px;
+    display: flex;
+}
+.contactside1{
+    width: 50%;
+    height: 700px;
+    padding-left: 5px;
+}
+.map{
+    font-size: 32px;
+    text-align: left;
+    padding-left: 20px;
+    padding-top: 30px;
+}
+iframe{
+    padding-left: 40px;
+    padding-top: 50px;
+}
+.contactside2{
+    text-align: justify;
+    padding-top: 70px;
+    padding-left: 25px;
+    width: 50%;
+    height: 700px;
+}
+.aimdetail{
+    font-size: 22px;
+    text-align: justify;
+    padding-left: 30px;
+    padding-right: 80px;
+    width: 80%;
+}
+.contactdetail{
+    font-size: 20px;
+    text-align: right;
+    padding-right: 15%;
+}

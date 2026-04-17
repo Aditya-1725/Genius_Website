@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="adminpanel.css">
+    <link rel="stylesheet" href="managestudent.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Side Panel -->
+        <div class="side-panel">
+            <h2>Admin Panel</h2>
+            <ul class="nav-tabs">
+                <li><a href="adminpanel.html">Add Student Profile</a></li>
+                <li><a href="managestudent.html">Manage Student Profile</a></li>
+                <li><a href="viewenquirydesign.php">View Entered Enquiries</a></li>
+            </ul>
+            <div class="logout">
+                <a href="index.html" class="logout-btn">Logout</a>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <div class="form-container">
+                <h1>Manage Student Profile</h1>
+                <form action="fetchStudent.php" method="post">
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" name="username" required>
+        
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required>
+        
+                    <button type="submit" name="fetch">Fetch Student</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

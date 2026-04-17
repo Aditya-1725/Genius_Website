@@ -1,0 +1,145 @@
+/* Apply this globally */
+body {
+    font-family: Arial, sans-serif;
+}
+
+.side-panel {
+    width: 250px; /* Fixed width for side panel */
+    background-color: #6c86f8;
+    color: white;
+    padding: 20px;
+    position: fixed; /* Fix position to prevent scrolling */
+    height: 100vh; /* Full viewport height */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Space between navigation links and logout */
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+    top: 0;
+    left: 0;
+}
+
+.side-panel h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-tabs {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-tabs li {
+    margin-bottom: 15px;
+}
+
+.nav-tabs a {
+    display: block;
+    text-decoration: none;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 5px;
+    background: linear-gradient(135deg, #433c9c, #6e66db);
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.nav-tabs a:hover,
+.nav-tabs a:focus {
+    background: linear-gradient(135deg, #433c9c, #6e66db);
+    transform: scale(1.05);
+}
+
+.logout {
+    margin-top: auto; /* Push the logout button near the bottom */
+    padding-bottom: 50px; /* Lift logout slightly from the edge */
+    text-align: center;
+}
+
+.logout-btn {
+    text-decoration: none;
+    color: white;
+    display: block;
+    text-align: center;
+    padding: 12px 20px; /* Match nav-tabs padding */
+    border-radius: 5px; /* Match nav-tabs border radius */
+    background: linear-gradient(135deg, #ff4d4d, #f76b6b); /* Consistent gradient */
+    font-size: 16px; /* Match nav-tabs font size */
+    font-weight: bold;
+    transition: transform 0.4s ease, background-color 0.4s ease, box-shadow 0.4s ease;
+    cursor: pointer;
+}
+
+.logout-btn:hover {
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(255, 65, 108, 0.7), 0 0 30px rgba(255, 75, 43, 0.7);
+}
+
+.logout-btn:active {
+    transform: scale(1.03);
+    box-shadow: 0 0 10px rgba(255, 65, 108, 0.5), 0 0 20px rgba(255, 75, 43, 0.5);
+}
+
+/* Main Content Styling */
+.main-content {
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Form Container */
+.form-container {
+    background-color: white;
+    padding: 20px 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+}
+
+h1 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: block;
+    color: #34495e;
+}
+
+input, textarea, button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #2980b9;
+    color: white;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #1f618d;
+}
+
+.delete-btn {
+    background-color: #c0392b;
+}
+
+.delete-btn:hover {
+    background-color: #a93226;
+}

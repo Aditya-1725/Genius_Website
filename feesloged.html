@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Genius Classes</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="head_foot_style.css">
+    <link rel="stylesheet" href="fees.css">
+    <link rel="icon" type="image/x-icon" href="./Image/G-logo transparent.png">
+</head>
+<body>
+<!-- Header -->
+<header>
+    <div class="nav-bar">
+        <div class="nav-div">
+            <div class="img"></div>
+        </div>
+        <div class="nav-tab">
+            <a class="tab border" href="homeloged.html">Home</a>
+            <a class="tab border" href="gallarypageloged.html">Gallery</a>
+            <a class="tab border" href="feesloged.html">Fees Structure</a>
+            <a class="tab border" href="contactusloged.html">Contact Us</a>
+            <a class="tab border" href="profile.html">Student Portal</a>
+        </div>
+    </div>
+    </header>
+<!-- Header close -->
+    <!-- Content Start -->
+    <h2 class="head-text">Fees Structure</h2>
+<!-- Class Div for English Medium -->
+<div class="fees-structure-class">
+    <div class="class-container">
+        <h2>English Medium</h2>
+        <div class="class-box" onclick="showModal('ePlay-Group')">Play Group</div>
+        <div class="class-box" onclick="showModal('eNur-sr')">Nur to Sr</div>
+        <div class="class-box" onclick="showModal('eClass 1')">Class 1</div>
+        <div class="class-box" onclick="showModal('eClass 2')">Class 2</div>
+        <div class="class-box" onclick="showModal('eClass 3')">Class 3</div>
+        <div class="class-box" onclick="showModal('eClass 4')">Class 4</div>
+        <div class="class-box" onclick="showModal('eClass 5')">Class 5</div>
+        <div class="class-box" onclick="showModal('eClass 6')">Class 6</div>
+        <div class="class-box" onclick="showModal('eClass 7')">Class 7</div>
+        <div class="class-box" onclick="showModal('eClass 8')">Class 8</div>
+    </div>
+
+    <!-- Class Div for Hindi Medium -->
+    <div class="class-container">
+        <h2>Hindi Medium</h2>
+        <div class="class-box" onclick="showModal('hPlay-Group')">Play Group</div>
+        <div class="class-box" onclick="showModal('hNur-sr')">Nur to Sr</div>
+        <div class="class-box" onclick="showModal('hClass 1')">Class 1</div>
+        <div class="class-box" onclick="showModal('hClass 2')">Class 2</div>
+        <div class="class-box" onclick="showModal('hClass 3')">Class 3</div>
+        <div class="class-box" onclick="showModal('hClass 4')">Class 4</div>
+        <div class="class-box" onclick="showModal('hClass 5')">Class 5</div>
+        <div class="class-box" onclick="showModal('hClass 6')">Class 6</div>
+        <div class="class-box" onclick="showModal('hClass 7')">Class 7</div>
+        <div class="class-box" onclick="showModal('hClass 8')">Class 8</div>
+    </div>
+
+    <!-- Class Div for Gujarati Medium -->
+    <div class="class-container">
+        <h2>Gujarati Medium</h2>
+        <div class="class-box" onclick="showModal('gPlay-Group')">Play Group</div>
+        <div class="class-box" onclick="showModal('gNur-sr')">Nur to Sr</div>
+        <div class="class-box" onclick="showModal('gClass 1')">Class 1</div>
+        <div class="class-box" onclick="showModal('gClass 2')">Class 2</div>
+        <div class="class-box" onclick="showModal('gClass 3')">Class 3</div>
+        <div class="class-box" onclick="showModal('gClass 4')">Class 4</div>
+        <div class="class-box" onclick="showModal('gClass 5')">Class 5</div>
+        <div class="class-box" onclick="showModal('gClass 6')">Class 6</div>
+        <div class="class-box" onclick="showModal('gClass 7')">Class 7</div>
+        <div class="class-box" onclick="showModal('gClass 8')">Class 8</div>
+    </div>
+
+    <!-- Class Div for Marathi Medium -->
+    <div class="class-container">
+        <h2>Marathi Medium</h2>
+        <div class="class-box" onclick="showModal('mPlay-Group')">Play Group</div>
+        <div class="class-box" onclick="showModal('mNur-sr')">Nur to Sr</div>
+        <div class="class-box" onclick="showModal('mClass 1')">Class 1</div>
+        <div class="class-box" onclick="showModal('mClass 2')">Class 2</div>
+        <div class="class-box" onclick="showModal('mClass 3')">Class 3</div>
+        <div class="class-box" onclick="showModal('mClass 4')">Class 4</div>
+        <div class="class-box" onclick="showModal('mClass 5')">Class 5</div>
+        <div class="class-box" onclick="showModal('mClass 6')">Class 6</div>
+        <div class="class-box" onclick="showModal('mClass 7')">Class 7</div>
+        <div class="class-box" onclick="showModal('mClass 8')">Class 8</div>
+    </div>
+</div>
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <h2 id="modal-title">Fees Structure:</h2><br>
+            <div id="modal-body">
+                <!-- Table content will be dynamically inserted here -->
+            </div>
+            <button class="close-btn" onclick="closeModal()">Close</button>
+        </div>
+    </div>
+
+    <script src="fees.js"></script>
+    <!-- Content End -->
+    <!-- Footer -->
+    <footer>
+        <div class="foot-icon">
+            
+            <div class="foot_icons">
+                <i class="fa-brands fa-square-instagram i1"></i>
+                <i class="fa-brands fa-youtube i2"></i>
+                <i class="fa-brands fa-facebook i3"></i>
+                <i class="fa-brands fa-square-whatsapp i4"></i>
+                <i class="fa-solid fa-envelope i5"></i>
+            </div>
+        </div>
+        <div class="copyright">
+            <div class="copyright-text">Copyright&copy;&nbsp;2024 Genius Classes.All Rights reserved.</div>
+        </div>
+    </footer>
+<!-- Footer closed -->
+</body>
+</html>

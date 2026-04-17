@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}      
+.login_outer{
+    height: 650px;
+    width: 100%;
+    display: flex;
+    background-image: url('./Image/login image.jpg');
+    background-size: cover;
+    background-repeat: no-repeat; 
+    justify-content: center;
+    align-items: center;
+}
+.middle_img{
+    background: transparent;
+    background-size: 800px;
+    background-repeat: no-repeat;
+    border-radius: 25px;
+    backdrop-filter: blur(8px);
+    box-shadow: 5px 10px 15px #000;
+}
+.login_text{
+    font-size: 38px;
+    margin-top: 25px;
+    text-decoration: underline;
+    font-weight: bold;
+    background: linear-gradient(90deg, #d70606, #722104);   
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+}
+.login_inner{
+    background-color: transparent;
+    border: 3px solid #ccc;
+    border-radius: 20px;
+    height: 500px;
+    width: 400px;
+    font-size: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+input[type="text"] {
+    padding: 10px;
+    width: 90%;
+    font-size: 18px;
+    margin-top: 60px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+input[type="password"] {
+    padding: 10px;
+    width: 90%;
+    margin: 40px 0;
+    font-size: 18px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.loginbtn {
+    padding: 10px;
+    margin: 38px 0;
+    border: transparent;
+    border-radius: 5px;
+    background: #66c07a;
+    transition: all 0.2s;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    width: 80%;
+    cursor: pointer;
+}
+.loginbtn:hover {
+    background: #3ac758;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.5);
+}
+.loginbtn:active {
+    transform: translateY(2px);
+    background:#0ac934;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+input[type="checkbox"] {
+    cursor: pointer;
+}
+.remember_me {
+    align-self: flex-start;
+    margin-top: -25px;
+    margin-left: 5%;
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+}

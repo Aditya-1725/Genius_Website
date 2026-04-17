@@ -1,0 +1,201 @@
+*{
+    margin: 0;
+    border: border-box;
+}
+body{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+}
+.nav-bar{
+    background-color: #010028;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+.nav-div{
+    height: 50px;
+    width: 70px;
+    align-items: start;
+    margin-left: 25px;
+}
+.img {
+    background-image: url('./Image/G-logo.png');
+    background-size: cover;
+    background-position: center;
+    width: 50px;
+    height: 50px;
+    background-repeat: no-repeat;
+}
+.nav-tab{
+    align-items: center;
+    height: 65px;
+    width: 100%;
+    display: flex;
+    margin-left: 150px;
+    margin-right: 90px;
+    justify-content: space-between;
+}
+.nav-tab a {
+    text-decoration: none;
+    color: white;
+    padding: 10px 20px;
+    display: block;
+    border-radius: 30px;
+    transition: all 0.4s ease;
+    position: relative;
+    z-index: 1;
+    font-weight: bold;
+    font-size: 18px;
+}
+.nav-tab a:hover {
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    color: white;
+    transform: scale(1.1);
+    box-shadow: 0 8px 20px rgba(255, 65, 108, 0.6);
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+.nav-tab a::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    opacity: 0;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.4s ease, opacity 0.4s ease;
+    z-index: -1;
+}
+.nav-tab a:hover {
+    box-shadow: 0 0 10px rgba(255, 65, 108, 0.5), 0 0 20px rgba(255, 65, 108, 0.5);
+}
+
+.nav-btns{
+    display: flex;
+    justify-content: space-evenly;
+    width: 300px;
+}
+.nav-btn {
+    background: linear-gradient(135deg, #f3546b, #f1869d);
+    color: white;
+    padding: 10px 30px;
+    border-radius: 10px;
+    border: none;
+    transition: transform 0.4s ease, background-color 0.4s ease, box-shadow 0.4s ease;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+    outline: none;
+}
+
+.nav-btn:hover {
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    color: white;
+    box-shadow: 0 0 15px rgba(255, 65, 108, 0.7), 0 0 30px rgba(255, 75, 43, 0.7);
+    transform: scale(1.1);
+}
+.nav-btn:active {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(255, 65, 108, 0.5), 0 0 20px rgba(255, 75, 43, 0.5);
+}
+
+/* Header closed */
+
+.enquiry{
+    height: 100px;
+    display: flex;
+    align-items: center;
+    margin-top: 50px;
+    padding-left: 130px;
+}
+#enquiry_btn {
+    padding: 25px 45px;
+    border-radius: 15px;
+    font-size: 26px;
+    border: none;
+    transition: transform 0.4s ease, background 0.4s ease, box-shadow 0.4s ease;
+    background: linear-gradient(135deg, #6a5acd, #1e90ff);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    background-size: 200% 200%;
+    animation: gradientMove 5s ease infinite;
+}
+#enquiry_btn:hover {
+    transform: scale(1.2);
+    background: linear-gradient(135deg, #43e97b, #38f9d7);
+    color: black;
+    box-shadow: 0 0 15px rgba(56, 249, 215, 0.7), 0 0 30px rgba(67, 233, 123, 0.7);
+    transition: 0.3s ease-in-out;
+}
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Footer */
+.foot-icon{
+    height: 70px;
+    width: 100%;
+    background-color: #2b294f;
+}
+.foot_icons{
+    display: flex;
+    height: 70px;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+}
+.i1, .i2, .i3, .i4, .i5{
+    margin-left: 25px;
+    font-size: 32px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+.i1:hover, .i2:hover, .i3:hover, .i4:hover, .i5:hover{
+    transform: scale(1.4);
+}
+.i1{
+    background: linear-gradient(0deg, #f9ce34, #ee2a7b, #6228d7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.i2{
+    color: red;
+}
+.i3{
+    color: #316ff6;
+}
+.i4{
+    color: #1ed117;
+}
+.i5{
+    color: white;
+}
+.copyright{
+    height: 30px;
+    width: 100%;
+    color: white;
+    background-color: #0a083f;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+.copyright-text{
+    font-size: 14px;
+    height: 30px;
+    padding-top: 3px;
+    align-items: center;
+    justify-content: center;
+}

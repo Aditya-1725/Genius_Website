@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Genius Classes</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="head_foot_style.css">
+    <link rel="stylesheet" href="enquirystyle.css">
+    <link rel="icon" type="image/x-icon" href="./Image/G-logo transparent.png">
+</head>
+<body>
+<!-- Header -->
+<header>
+    <div class="nav-bar">
+        <div class="nav-div">
+            <div class="img"></div>
+        </div>
+        <div class="nav-tab">
+            <a class="tab border" href="index.html">Home</a>
+            <a class="tab border" href="gallarypage.html">Gallery</a>
+            <a class="tab border" href="fees.html">Fees Structure</a>
+            <a class="tab border" href="contactus.html">Contact Us</a>
+        </div>
+        <div class="nav-btns">
+            <a href="login.html"><button class="nav-btn">Login</button></a>
+        </div>
+    </div>
+    </header>
+<!-- Header close -->
+<div class="background">
+    <div class="registration-form">
+        <h2>Register</h2>
+        <form action="enquiry.php" method="post">
+
+            <label for="student-name">Full Name of the Student:</label>
+            <input type="text" id="student-name" name="student_name" required>
+
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" required>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required>
+
+            <label for="class-select">Class for Admission:</label>
+            <select id="class-select" name="class" required>
+                <option value="">Select a class</option>
+                <option value="Play-Group">Play-Group</option>
+                <option value="Nur - Sr.">Nur - Sr.</option>
+                <option value="Class 1">Class 1</option>
+                <option value="Class 2">Class 2</option>
+                <option value="Class 3">Class 3</option>
+                <option value="Class 4">Class 4</option>
+                <option value="Class 5">Class 5</option>
+                <option value="Class 6">Class 6</option>
+                <option value="Class 7">Class 7</option>
+                <option value="Class 8">Class 8</option>
+              </select>
+
+            <label for="parent-name">Parent Full Name:</label>
+            <input type="text" id="parent-name" name="parent_name" required>
+            <label for="contact">Contact Number:</label>
+            <input type="tel" id="contact" name="contact" required>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="time-select">Select a Time for Meeting:</label>
+            <select id="time-select" name="time" required>
+                <option value="">Select a Time</option>
+                <option value="9:00 - 11:00 AM">9:00 - 11:00 AM</option>
+                <option value="2:00 - 4:00 PM">2:00 - 4:00 PM</option>
+                <option value="4:00 - 6:00 PM">4:00 - 6:00 PM</option>
+                <option value="6:00 - 8:00 PM">6:00 - 8:00 PM</option>
+              </select>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>

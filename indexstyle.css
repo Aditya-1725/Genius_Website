@@ -1,0 +1,210 @@
+.home_img{
+    background-image: url('./Image/colorful-marker-pens-white-background.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 700px;
+}
+.home_heading_logo{
+    background-image: url('./Image/Genius color 1.png');
+    background-size: cover;
+    height: 300px;
+    width: 700px;
+}
+.home_heading {
+    font-size: 85px;
+    color: rgba(255, 255, 255, 0.9);
+    text-shadow: 3px 5px 8px rgba(0, 0, 0, 0.7);
+    padding-left: 50px;
+    padding-top: 30px;
+    font-weight: bold;
+    background: linear-gradient(to right, #352efb, #4743bc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: slideUp 1.4s ease-out;
+}
+@keyframes slideUp {
+    0% {
+      opacity: 0;
+      transform: translateY(50px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+.homebox_tab{
+    height: 280px;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    align-content: center;
+    background-color: #ccc;
+}
+.homebox{
+    height: 200px;
+    width: 200px;
+    cursor: pointer;
+    background-color: rgb(253, 162, 177);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease;
+}
+.homebox:hover{
+    transform: scale(1.2);
+}
+.homeboximg1{
+    margin-top: 9px;
+    height: 150px;
+    width: 150px;
+    background-image: url('./Image/Attendance.png');
+    background-size: cover;
+    border-radius: 20px;
+}
+.homeboximg2{
+    margin-top: 9px;
+    height: 150px;
+    width: 150px;
+    background-image: url('./Image/gallery 1.png');
+    background-size: cover;
+    border-radius: 20px;
+}
+.homeboximg3{
+    margin-top: 9px;
+    height: 150px;
+    width: 150px;
+    background-image: url('./Image/books heap_2.png');
+    background-size: cover;
+    border-radius: 20px;
+}   
+.homeboximg4{
+    margin-top: 9px;
+    height: 150px;
+    width: 150px;
+    background-image: url('./Image/contact_us.png');
+    background-size: cover;
+    border-radius: 20px;
+}
+.homeboxp{
+    margin-top: 4px;
+}
+.tabhome{
+    color: #303030;
+    text-decoration: none;
+}
+.subjectbg {
+    background: linear-gradient(to bottom right, #f0f0f0, #ccc);
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 0;
+}
+
+.About_class_med {
+    margin-top: 20px;
+    font-size: 28px;
+    height: auto;
+    width: 75%;
+    text-align: left;
+    color: #333;
+}
+
+.Subject_border {
+    margin: 50px 0;
+    width: 80%;
+    border: 5px double rgb(90, 88, 88);
+    border-radius: 30px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.subjecttext {
+    width: 100%;
+    text-align: center;
+    height: 30px;
+    font-weight: 700;
+    font-size: 30px;
+    margin: 15px 0;
+    text-decoration: underline;
+    color: #4a4a4a;
+}
+
+.subjectflexcreate {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.Subjectouter {
+    display: flex;
+    flex-direction: column;
+    background-color: #d0b5b5;
+    padding: 20px;
+    border-radius: 15px;
+    justify-content: flex-start;
+    align-items: center;
+    margin: 10px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    flex: 1 0 18%;
+}
+
+.Subjectouter:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+.last-block {
+    flex: 0 0 200px;
+    
+}
+.img1, .img2, .img3, .img4, .img5, .img6, .img7, .img8, .img9 {
+    background-size: cover;
+    height: 70px;
+    width: 70px;
+    margin-bottom: 10px;
+}
+
+.img1 {
+    background-image: url('./Image/Science.png');
+}
+.img2 {
+    background-image: url('./Image/Maths.png');
+}
+.img3 {
+    background-image: url('./Image/SS.png');
+}
+.img4 {
+    background-image: url('./Image/Hindi.png');
+}
+.img5 {
+    background-image: url('./Image/Gujarati.png');
+}
+.img6 {
+    background-image: url('./Image/Sanskrit.png');
+}
+.img7 {
+    background-image: url('./Image/Computer.png');
+}
+.img8 {
+    background-image: url('./Image/GK.png');
+}
+.img9 {
+    background-image: url('./Image/Marathi.png');
+}
+
+.title {
+    margin-top: 15px;
+    font-size: 24px;
+    text-align: center;
+    color: #303030;
+}
+
+.aboutus_home{
+    height: 300px;
+    width: 100%;
+}

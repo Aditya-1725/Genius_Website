@@ -1,0 +1,82 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #6a82fb, #fc5c7d); 
+}
+.background {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+.registration-form {
+    background: rgba(255, 255, 255, 0.9);
+    color: #333;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    width: 60%;
+    margin: 100px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+h2{
+    text-align: center;
+    font-size: 36px;
+}
+label {
+    margin-top: 10px;
+    display: block;
+}
+
+input {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #333;
+    border-radius: 5px;
+    font-size: 18px;
+    background: rgba(0, 0, 0, 0.05);
+    color: #333;
+}
+
+input:hover {
+    background: rgba(0, 0, 0, 0.1);
+}
+
+button {
+    background: #ffcc00;
+    color: black;
+    padding: 10px;
+    border: none;
+    margin-top: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    transition: all 0.2s;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+button:hover {
+    background: #ffd700;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+button:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #333;
+    border-radius: 5px;
+    font-size: 18px;
+    background: rgba(0, 0, 0, 0.05);
+    color: #333;
+    appearance: none;
+    cursor: pointer;
+}
+select:hover {
+    background: rgba(0, 0, 0, 0.1);
+}
